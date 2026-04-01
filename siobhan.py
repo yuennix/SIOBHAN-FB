@@ -2566,7 +2566,7 @@ while True:
                 if password_choice == 'B':
                     break
 it
-                if password_choice not in ['1', '2']:
+                if password_choice not in ['1','2']:
                     password_choice = '2'
                     custom_password = 'weynnorms'
                 elif password_choice == '2':
